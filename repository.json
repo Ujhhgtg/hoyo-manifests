@@ -1,0 +1,17 @@
+{
+  "name": "miHoYo CN game manifests",
+  "description": "Third-party TwintailLauncher manifests for miHoYo's Chinese game clients (Official CN and Bilibili servers).",
+  "maintainers": [
+    "Ujhhgtg"
+  ],
+  "manifests": [
+    "hk4e_cn.json",
+    "hk4e_bilibili.json",
+    "hkrpg_cn.json",
+    "hkrpg_bilibili.json",
+    "nap_cn.json",
+    "nap_bilibili.json",
+    "bh3_cn.json",
+    "hyg_cn.json"
+  ]
+}

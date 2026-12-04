@@ -1,0 +1,207 @@
+{
+  "version": 1,
+  "display_name": "Honkai: StarRail (CN Bilibili)",
+  "biz": "hkrpg_bilibili",
+  "latest_version": "4.7.0",
+  "game_versions": [
+    {
+      "metadata": {
+        "versioned_name": "Honkai: StarRail 4.7.0 (CN Bilibili)",
+        "version": "4.7.0",
+        "download_mode": "DOWNLOAD_MODE_CHUNK",
+        "game_hash": "",
+        "index_file": "",
+        "res_list_url": "https://autopatchcn.bhsr.com/client/sophon/chunks/cxi9zq9xwjk0/20261030/4.7.0/jtxaUnbtOZLC",
+        "diff_list_url": {
+          "game": "https://autopatchcn.bhsr.com/client/sophon/diffs/cxi9zq9xwjk0/20261030/4.7.0/a5DGInxRg4Xo/10054",
+          "en_us": "https://autopatchcn.bhsr.com/client/sophon/diffs/cxi9zq9xwjk0/20261030/4.7.0/a5DGInxRg4Xo/10056",
+          "zh_cn": "https://autopatchcn.bhsr.com/client/sophon/diffs/cxi9zq9xwjk0/20261030/4.7.0/a5DGInxRg4Xo/10055",
+          "ja_jp": "https://autopatchcn.bhsr.com/client/sophon/diffs/cxi9zq9xwjk0/20261030/4.7.0/a5DGInxRg4Xo/10057",
+          "ko_kr": "https://autopatchcn.bhsr.com/client/sophon/diffs/cxi9zq9xwjk0/20261030/4.7.0/a5DGInxRg4Xo/10058"
+        }
+      },
+      "assets": {
+        "game_icon": "https://launcher-webstatic.mihoyo.com/launcher-public/2026/05/14/e5c62a66bfbdcc75a22886609d99f455_754396493013555772.png",
+        "game_background": "https://launcher-webstatic.mihoyo.com/launcher-public/2026/11/06/710a2f8876cd135cb631c8ea52b1341a_292872236305920593.webp",
+        "game_live_background": "https://launcher-webstatic.mihoyo.com/launcher-public/2026/11/06/9a062ecd9e08884c85e56b578b53a658_253927802122196407.webm"
+      },
+      "game": {
+        "full": [
+          {
+            "file_url": "https://autopatchcn.bhsr.com/client/sophon/manifests/cxi9zq9xwjk0/20261030/4.7.0/jtxaUnbtOZLC/manifest_0e4269e70b1ad07e_6110fa9c21b26d52920107fb5e71d9d2",
+            "compressed_size": "103377164480",
+            "decompressed_size": "105915142069",
+            "file_hash": "6110fa9c21b26d52920107fb5e71d9d2",
+            "file_path": "https://autopatchcn.bhsr.com/client/sophon/chunks/cxi9zq9xwjk0/20261030/4.7.0/jtxaUnbtOZLC",
+            "region_code": ""
+          }
+        ],
+        "diff": [
+          {
+            "file_url": "https://autopatchcn.bhsr.com/client/sophon/manifests/cxi9zq9xwjk0/20261030/4.7.0/a5DGInxRg4Xo/manifest_b662972e2f1c8c78_1495f7743cbd6512f9aa96c11601539f",
+            "compressed_size": "5823936268",
+            "decompressed_size": "5823936268",
+            "file_hash": "1495f7743cbd6512f9aa96c11601539f",
+            "file_path": "https://autopatchcn.bhsr.com/client/sophon/diffs/cxi9zq9xwjk0/20261030/4.7.0/a5DGInxRg4Xo/10054",
+            "diff_type": "ldiff",
+            "original_version": "4.6.0",
+            "delete_files": []
+          }
+        ]
+      },
+      "audio": {
+        "full": [
+          {
+            "file_url": "https://autopatchcn.bhsr.com/client/sophon/manifests/cxi9zq9xwjk0/20261030/4.7.0/jtxaUnbtOZLC/manifest_4ea0efd4ec903433_17e27e86e8c125fe5fdf0654cfe9d913",
+            "compressed_size": "15322525874",
+            "decompressed_size": "15413893040",
+            "file_hash": "17e27e86e8c125fe5fdf0654cfe9d913",
+            "file_path": "https://autopatchcn.bhsr.com/client/sophon/chunks/cxi9zq9xwjk0/20261030/4.7.0/jtxaUnbtOZLC",
+            "language": "en-us",
+            "region_code": ""
+          },
+          {
+            "file_url": "https://autopatchcn.bhsr.com/client/sophon/manifests/cxi9zq9xwjk0/20261030/4.7.0/jtxaUnbtOZLC/manifest_d661cb6b87d9177d_538657f961efa5766813f93b24963fb4",
+            "compressed_size": "12614513978",
+            "decompressed_size": "12633174396",
+            "file_hash": "538657f961efa5766813f93b24963fb4",
+            "file_path": "https://autopatchcn.bhsr.com/client/sophon/chunks/cxi9zq9xwjk0/20261030/4.7.0/jtxaUnbtOZLC",
+            "language": "zh-cn",
+            "region_code": ""
+          },
+          {
+            "file_url": "https://autopatchcn.bhsr.com/client/sophon/manifests/cxi9zq9xwjk0/20261030/4.7.0/jtxaUnbtOZLC/manifest_c0431fe18031980c_841f5ca2186abebbcf3bd8854a9af42b",
+            "compressed_size": "12563438186",
+            "decompressed_size": "12798556374",
+            "file_hash": "841f5ca2186abebbcf3bd8854a9af42b",
+            "file_path": "https://autopatchcn.bhsr.com/client/sophon/chunks/cxi9zq9xwjk0/20261030/4.7.0/jtxaUnbtOZLC",
+            "language": "ko-kr",
+            "region_code": ""
+          },
+          {
+            "file_url": "https://autopatchcn.bhsr.com/client/sophon/manifests/cxi9zq9xwjk0/20261030/4.7.0/jtxaUnbtOZLC/manifest_5dcf20a8b89c6d06_f3a0dd773aaa81884162e43914802abb",
+            "compressed_size": "15632523451",
+            "decompressed_size": "15832656038",
+            "file_hash": "f3a0dd773aaa81884162e43914802abb",
+            "file_path": "https://autopatchcn.bhsr.com/client/sophon/chunks/cxi9zq9xwjk0/20261030/4.7.0/jtxaUnbtOZLC",
+            "language": "ja-jp",
+            "region_code": ""
+          }
+        ],
+        "diff": [
+          {
+            "file_url": "https://autopatchcn.bhsr.com/client/sophon/manifests/cxi9zq9xwjk0/20261030/4.7.0/a5DGInxRg4Xo/manifest_94aaee532ec422a7_ecc8c348b1ec80a34478887a200a6be8",
+            "compressed_size": "301332976",
+            "decompressed_size": "301332976",
+            "file_hash": "ecc8c348b1ec80a34478887a200a6be8",
+            "file_path": "https://autopatchcn.bhsr.com/client/sophon/diffs/cxi9zq9xwjk0/20261030/4.7.0/a5DGInxRg4Xo/10056",
+            "diff_type": "ldiff",
+            "original_version": "4.6.0",
+            "language": "en-us"
+          },
+          {
+            "file_url": "https://autopatchcn.bhsr.com/client/sophon/manifests/cxi9zq9xwjk0/20261030/4.7.0/a5DGInxRg4Xo/manifest_fe10a9cba362ff40_89e9431085ad31106a78fdb03f2f3820",
+            "compressed_size": "219180076",
+            "decompressed_size": "219180076",
+            "file_hash": "89e9431085ad31106a78fdb03f2f3820",
+            "file_path": "https://autopatchcn.bhsr.com/client/sophon/diffs/cxi9zq9xwjk0/20261030/4.7.0/a5DGInxRg4Xo/10055",
+            "diff_type": "ldiff",
+            "original_version": "4.6.0",
+            "language": "zh-cn"
+          },
+          {
+            "file_url": "https://autopatchcn.bhsr.com/client/sophon/manifests/cxi9zq9xwjk0/20261030/4.7.0/a5DGInxRg4Xo/manifest_d2e61402a94c5852_5102942a51466c4e6efba976df86907a",
+            "compressed_size": "232178858",
+            "decompressed_size": "232178858",
+            "file_hash": "5102942a51466c4e6efba976df86907a",
+            "file_path": "https://autopatchcn.bhsr.com/client/sophon/diffs/cxi9zq9xwjk0/20261030/4.7.0/a5DGInxRg4Xo/10058",
+            "diff_type": "ldiff",
+            "original_version": "4.6.0",
+            "language": "ko-kr"
+          },
+          {
+            "file_url": "https://autopatchcn.bhsr.com/client/sophon/manifests/cxi9zq9xwjk0/20261030/4.7.0/a5DGInxRg4Xo/manifest_6266d539baa9ada2_91695149efd09e3460b5612df3019a18",
+            "compressed_size": "274228889",
+            "decompressed_size": "274228889",
+            "file_hash": "91695149efd09e3460b5612df3019a18",
+            "file_path": "https://autopatchcn.bhsr.com/client/sophon/diffs/cxi9zq9xwjk0/20261030/4.7.0/a5DGInxRg4Xo/10057",
+            "diff_type": "ldiff",
+            "original_version": "4.6.0",
+            "language": "ja-jp"
+          }
+        ]
+      }
+    }
+  ],
+  "paths": {
+    "audio_pkg_res_dir": "StarRail_Data/Persistent/Audio/AudioPackage/Windows",
+    "exe_filename": "StarRail.exe",
+    "installation_dir": "Star Rail Game",
+    "screenshot_dir": "StarRail_Data/ScreenShots",
+    "screenshot_dir_relative_to": "data_dir"
+  },
+  "assets": {
+    "game_icon": "https://launcher-webstatic.mihoyo.com/launcher-public/2026/05/14/e5c62a66bfbdcc75a22886609d99f455_754396493013555772.png",
+    "game_background": "https://launcher-webstatic.mihoyo.com/launcher-public/2026/11/06/710a2f8876cd135cb631c8ea52b1341a_292872236305920593.webp",
+    "game_live_background": "https://launcher-webstatic.mihoyo.com/launcher-public/2026/11/06/9a062ecd9e08884c85e56b578b53a658_253927802122196407.webm"
+  },
+  "telemetry_hosts": [
+    "log-upload.mihoyo.com",
+    "hkrpg-log-upload.mihoyo.com",
+    "public-data-api.mihoyo.com",
+    "minor-api.mihoyo.com"
+  ],
+  "extra": {
+    "fps_unlock_options": [
+      "72",
+      "90",
+      "120"
+    ],
+    "graphics_api_options": {
+      "default": "",
+      "options": [
+        {
+          "value": "",
+          "name": ""
+        }
+      ]
+    },
+    "switches": {
+      "fps_unlocker": true,
+      "jadeite": false,
+      "xxmi": true,
+      "graphics_api": false
+    },
+    "compat_overrides": {
+      "install_to_prefix": false,
+      "disable_protonfixes": true,
+      "protonfixes_id": "",
+      "protonfixes_store": "",
+      "stub_wintrust": true,
+      "block_first_req": true,
+      "proton_compat_config": [
+        "noxalia"
+      ],
+      "override_runner": {
+        "linux": {
+          "enabled": false,
+          "runner_version": ""
+        },
+        "macos": {
+          "enabled": false,
+          "runner_version": ""
+        }
+      },
+      "min_runner_versions": [],
+      "winetricks_verbs": [
+        "vcrun2022"
+      ]
+    },
+    "steam_import_config": {
+      "enabled": false,
+      "steam_appid_txt": "",
+      "steam_api_dll": ""
+    },
+    "preload": {}
+  }
+}
