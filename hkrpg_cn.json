@@ -22,8 +22,8 @@
       },
       "assets": {
         "game_icon": "https://launcher-webstatic.mihoyo.com/launcher-public/2026/05/14/d824123e77e762a0f350df1b560dcad0_8859327557457118203.png",
-        "game_background": "https://launcher-webstatic.mihoyo.com/launcher-public/2026/10/29/710a2f8876cd135cb631c8ea52b1341a_7842019696573400284.webp",
-        "game_live_background": "https://launcher-webstatic.mihoyo.com/launcher-public/2026/10/29/9a062ecd9e08884c85e56b578b53a658_6756765925500594756.webm"
+        "game_background": "https://launcher-webstatic.mihoyo.com/launcher-public/2026/12/08/bcf0691ba8052d7f74c2baab0082ed22_5509348353370165878.webp",
+        "game_live_background": "https://launcher-webstatic.mihoyo.com/launcher-public/2026/12/08/4cbf248ca699cfbac1a7d68c7244c663_98190337915720082.webm"
       },
       "game": {
         "full": [
@@ -142,8 +142,8 @@
   },
   "assets": {
     "game_icon": "https://launcher-webstatic.mihoyo.com/launcher-public/2026/05/14/d824123e77e762a0f350df1b560dcad0_8859327557457118203.png",
-    "game_background": "https://launcher-webstatic.mihoyo.com/launcher-public/2026/10/29/710a2f8876cd135cb631c8ea52b1341a_7842019696573400284.webp",
-    "game_live_background": "https://launcher-webstatic.mihoyo.com/launcher-public/2026/10/29/9a062ecd9e08884c85e56b578b53a658_6756765925500594756.webm"
+    "game_background": "https://launcher-webstatic.mihoyo.com/launcher-public/2026/12/08/bcf0691ba8052d7f74c2baab0082ed22_5509348353370165878.webp",
+    "game_live_background": "https://launcher-webstatic.mihoyo.com/launcher-public/2026/12/08/4cbf248ca699cfbac1a7d68c7244c663_98190337915720082.webm"
   },
   "telemetry_hosts": [
     "log-upload.mihoyo.com",
